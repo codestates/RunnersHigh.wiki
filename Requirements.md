@@ -8,7 +8,7 @@
 * 
 
 ## Advanced
-* 단체 채팅기능 지원
+* socket.io 를 이용한 단체 채팅기능 지원
 * 
 
 ## Nightmare
