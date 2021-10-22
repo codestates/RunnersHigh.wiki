@@ -2,7 +2,8 @@
 
 <details>
 <summary>랜딩페이지</summary>
-![image](https://user-images.githubusercontent.com/78065205/138414818-a4131375-1bb3-42f3-b5b3-a0d92c5ec822.png)
+![image](https://user-images.githubusercontent.com/78065205/138416442-9315496c-8ad3-4e4c-9215-5cf36dee832f.png)
+
 </details>
 
 <details>
