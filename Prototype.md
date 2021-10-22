@@ -2,18 +2,22 @@
 
 <details>
 <summary>랜딩페이지</summary>
-![image](https://user-images.githubusercontent.com/78065205/138416442-9315496c-8ad3-4e4c-9215-5cf36dee832f.png)
-
+<img src="https://user-images.githubusercontent.com/78065205/138416442-9315496c-8ad3-4e4c-9215-5cf36dee832f.png" />
+<img src="" />
 </details>
 
 <details>
 <summary>마이페이지, 프로필 편집</summary>
+<img src="" />
+<img src="" />
 ![image](https://user-images.githubusercontent.com/78065205/138415665-1d9e2ccf-5c1e-4e1e-aa38-4b8863c7ba83.png)
 ![image](https://user-images.githubusercontent.com/78065205/138415675-f105463e-228b-4ba3-b4b8-624765ac3cbf.png)
 </details>
 
 <details>
 <summary>로그인, 회원가입</summary>
+<img src="" />
+<img src="" />
 ![image](https://user-images.githubusercontent.com/78065205/138415433-d776cc2a-3f2b-44aa-ae16-5805df7daefc.png)
 ![image](https://user-images.githubusercontent.com/78065205/138415450-f03e446c-758c-406a-9ee0-82fd20c757f9.png)
 </details>
