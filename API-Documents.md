@@ -61,13 +61,13 @@
 
 ## 댓글 API
 <details>
-<summary>[GET]댓글 조회</summary>
+<summary>댓글 조회</summary>
  
 ![댓글 조회](https://user-images.githubusercontent.com/81902846/138373681-7d6bf773-cb07-4d96-aa7f-05f0e5426e06.png)
 
 </details>
 <details>
-<summary>[GET]댓글 작성</summary>
+<summary>댓글 작성</summary>
    
 ![댓글 작성](https://user-images.githubusercontent.com/81902846/138374370-5b203c2c-8d6c-444e-9e3d-9ea5b05c11d5.png)
 
