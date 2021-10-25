@@ -30,7 +30,7 @@ Feat: Add get data api function
 ```
 
 ## Lint 규칙
-* semistandard 를 따릅니다.
+* standard 를 따릅니다.
 
 주요 규칙
 
@@ -38,7 +38,7 @@ Feat: Add get data api function
 * 오직 single quote만 사용, 템플릿 리터럴은 표현식 사용할때만 사용하세요.
 * var 는 사용하지 않습니다.
 * 키워드 다음엔 스페이스 하나를 띄워주세요.
-* 더 많은 정보는 https://standardjs.com/rules.html 를 참고하세요.
+* 더 많은 정보는 [![JavaScript Style Guide](https://img.shields.io/badge/code_style-standard-brightgreen.svg)](https://standardjs.com) 를 참고하세요.
 
 ## 브랜치 이름 형식
 | 종류    | 사용패턴                                     | 특징                                               |
