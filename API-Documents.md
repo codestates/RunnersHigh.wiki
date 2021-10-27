@@ -72,3 +72,5 @@
 ![댓글 작성](https://user-images.githubusercontent.com/81902846/138374370-5b203c2c-8d6c-444e-9e3d-9ea5b05c11d5.png)
 
 </details>
+
+링크: https://app.gitbook.com/s/e9IqnKXdC9fD64adQ480/
