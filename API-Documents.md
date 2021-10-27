@@ -19,7 +19,7 @@
 
 </details>
 <details>
-<summary>[POST]회원탈퇴</summary>
+<summary>[DELETE]회원탈퇴</summary>
 
 ![회원탈퇴](https://user-images.githubusercontent.com/81902846/138375282-98138404-c7b9-44b2-95c0-b333f18578c9.png)
 
