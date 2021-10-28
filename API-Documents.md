@@ -73,4 +73,4 @@
 
 </details>
 
-링크: 
+링크: https://app.gitbook.com/s/e9IqnKXdC9fD64adQ480/
