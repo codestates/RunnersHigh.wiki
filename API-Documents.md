@@ -1,5 +1,7 @@
 ## 회원 API
 
+링크: https://app.gitbook.com/s/e9IqnKXdC9fD64adQ480/
+
 <details>
 <summary>[POST]로그인</summary>
 
@@ -72,5 +74,3 @@
 ![댓글 작성](https://user-images.githubusercontent.com/81902846/139167664-1f751a32-69af-4ec8-a322-0229af48d002.png)
 
 </details>
-
-링크: https://app.gitbook.com/s/e9IqnKXdC9fD64adQ480/
