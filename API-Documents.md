@@ -39,11 +39,11 @@
 
 ## 게시물 API
 <details>
-<summary>[GET]개별 게시물 조회</summary>
+<summary>[GET]개별 게시물 조회(My Page)</summary>
 <img width="749" alt="개별 게시물 조회" src="https://user-images.githubusercontent.com/81902846/138375790-b97a3346-1fa3-43c9-9c6c-27b1263ba8b3.png">
 </details>
 <details>
-<summary>[GET]전체 게시물 조회</summary>
+<summary>[GET]전체 게시물 조회(Main Page)</summary>
 <img width="749" alt="전체 게시물 조회" src="https://user-images.githubusercontent.com/81902846/138375818-0c7148a0-cf66-4b32-9f9f-fb7e7991eba2.png">
 </details>
 <details>
