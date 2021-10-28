@@ -52,7 +52,7 @@
 </details>
 <details>
 <summary>[PATCH]게시물 수정</summary>
-<img width="749" alt="게시물 수정" src="https://user-images.githubusercontent.com/81902846/139171640-2a4dee12-46e4-47cd-87ae-8ce2709569c0.png">
+<img width="749" alt="게시물 수정" src="https://user-images.githubusercontent.com/81902846/139171977-d4d40cf1-e9dd-4f6a-92e8-fc066301d704.png">
 </details>
 <details>
 <summary>[DELETE]게시물 삭제</summary>
