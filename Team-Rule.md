@@ -31,14 +31,11 @@ Feat: Add get data api function
 
 ## Lint 규칙
 * standard 를 따릅니다.
+* VScode extension 중 JS Standard 를 설치하여 자동으로 교정 된 코드형식을 사용합니다.
 
-주요 규칙
 
-* space는 두 칸, 탭 사용 x
-* 오직 single quote만 사용, 템플릿 리터럴은 표현식 사용할때만 사용하세요.
-* var 는 사용하지 않습니다.
-* 키워드 다음엔 스페이스 하나를 띄워주세요.
-* 더 많은 정보는 [![JavaScript Style Guide](https://img.shields.io/badge/code_style-standard-brightgreen.svg)](https://standardjs.com) 를 참고하세요.
+
+
 
 ## 브랜치 이름 형식
 | 종류    | 사용패턴                                     | 특징                                               |
@@ -47,64 +44,6 @@ Feat: Add get data api function
 | dev     | dev                                          | 릴리즈 계획에 따라서 Github에서 기본 브랜치로 지정 |
 | feature | feature/이슈번호  feature/01                   | dev에 병합                                         |
 | hotfix  | hotfix/이슈번호  hotfix/#911                   | 메인에 병합                                        |
-
-## PR 형식
-
-* PR 제목
-```
-[Client] / #88 / edit: readme
-```
-
-* PR 본문
-* 아래 형식을 복사해 Github Pull Request 의 템플릿으로 지정 후 해당 본문은 삭제하시면 됩니다.
-
-```
-PR 타입(하나 이상의 PR 타입을 선택해주세요)
--[] 기능 추가
--[] 기능 삭제
--[] 버그 수정
--[] 의존성, 환경 변수, 빌드 관련 코드 업데이트
-
-반영 브랜치
-ex) feat/login -> dev
-
-변경 사항
-ex) 로그인 시, 구글 소셜 로그인 기능을 추가했습니다.
-
-테스트 결과
-ex) 베이스 브랜치에 포함되기 위한 코드는 모두 정상적으로 동작해야 합니다. 결과물에 대한 스크린샷, GIF, 혹은 라이브 데모가 가능하도록 샘플API를 첨부할 수도 있습니다.
-```
-
-## Issue 형식
-* Issue 제목
-```
-[title] / body
-```
-
-* 아래 형식을 복사해 Github Issue 의 템플릿으로 지정 후 해당 본문은 삭제하시면 됩니다.
-```
-Issue 타입(하나 이상의 Issue 타입을 선택해주세요)
--[] 기능 추가
--[] 기능 삭제
--[] 버그 수정
--[] 의존성, 환경 변수, 빌드 관련 코드 업데이트
-
-상세 내용
-ex) Github 소셜 로그인 기능이 필요합니다.
-
-예상 소요 시간
--[] `0.5h`
--[] `1h`
--[] `1.5h`
--[] `2h`
--[] `2.5h`
--[] `3h`
-
-라벨
-- 예상 소요 시간: `E: 1h`
-- 그룹: `client`, `server`
-- 긴급도: `High`, `Middle`, `Low`
-```
 
 ## 변수 이름 - Camel-case
 * clientLogin
