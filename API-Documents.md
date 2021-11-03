@@ -1,4 +1,4 @@
-링크: https://app.gitbook.com/s/e9IqnKXdC9fD64adQ480/
+링크: https://wangsun-kim.gitbook.io/runners-high/
 
 ## USER API
 ![USER API](https://user-images.githubusercontent.com/81902846/140008531-8853b7ff-fde6-414c-bc91-07918731961b.png)
